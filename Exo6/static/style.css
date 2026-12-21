@@ -1,0 +1,33 @@
+/* Mise en page générale */
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; }
+#main { max-width: 900px; margin: 20px auto; }
+
+/* Les formulaires */
+#form_container, #form_edit_container {
+    display: flex; gap: 6px; align-items: center; flex-wrap: wrap;
+    padding: 12px; border: 1px solid #ddd;
+}
+/* indispensable : "display:flex" annulerait sinon l'attribut hidden */
+[hidden] { display: none !important; }
+.form_label { font-weight: bold; }
+.form_field { height: 26px; width: 130px; }
+
+/* Le tableau */
+table { width: 100%; border-collapse: collapse; border-color: #ddd; }
+th { background-color: #027dbc; color: white; padding: 10px; }
+td { padding: 8px 10px; }
+.col_number { text-align: center; width: 10%; }
+.col_text { text-align: left; }
+th.col_text { text-align: center; }
+.col_chkbox { text-align: center; width: 5%; }
+.col_edit { text-align: center; width: 10%; }
+
+/* Le résumé */
+#summary { display: flex; justify-content: space-between; background: #eee; padding: 0 12px; }
+
+/* Les boutons */
+.btn-add { background-color: #00b300; height: 32px; cursor: pointer; border: 0; color: white; font-weight: bold; }
+.btn-actualiser { background-color: black; height: 32px; cursor: pointer; border: 0; color: white; font-weight: bold; }
+#container_btn { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 0; }
+.btn-console { background-color: darkgoldenrod; height: 32px; cursor: pointer; border: 0; color: white; font-weight: bold; }
+.btn-del { background-color: red; height: 32px; cursor: pointer; border: 0; color: white; font-weight: bold; }
